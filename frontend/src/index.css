@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* If you want the dark background to show up immediately */
+@theme {
+  --color-slate-900: #0f172a;
+  --color-slate-800: #1e293b;
+}
+
+body {
+  @apply bg-slate-900 text-white;
+}
